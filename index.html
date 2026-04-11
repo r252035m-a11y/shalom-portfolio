@@ -1,130 +1,45 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Shalom Hlupo Portfolio</title>
-
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Password Generator</title>
+<link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
+<!-- Password generator container -->
 <div class="container">
+    <h2>Password Generator</h2>
 
-  <!-- Breadcrumb -->
-  <div class="breadcrumbs">Home</div>
+    <!-- Display generated password -->
+    <input type="text" id="password" readonly>
 
-  <!-- Profile -->
-  <img src="myimage.jpg.png" class="profile-pic">
+    <!-- Options -->
+    <div class="options">
+        <label>Password Length:</label>
+        <input type="number" id="length" value="12" min="6" max="30">
 
-  <h1>Shalom Hlupo</h1>
+        <br><br>
 
-  <p class="intro">
-    Hello, my name is Shalom. I'm a student at Midlands State University currently studying Computer Science.
-    Below are some of the things I have worked on since I started learning.
-    <br><br>
-    I am passionate about becoming a professional in web development, cybersecurity, and artificial intelligence.
-    My goal is to build secure, intelligent, and impactful digital solutions that can make a difference in the world.
-  </p>
-
-  <!-- Skills + Certifications -->
-  <section>
-    <div class="breadcrumbs">Home / Skills & Certifications</div>
-    <h2>Skills & Certifications</h2>
-
-    <!-- Skills Categories -->
-    <h3>Programming Languages</h3>
-    <ul>
-      <li>HTML</li>
-      <li>CSS</li>
-      <li>Python</li>
-    </ul>
-
-    <h3>Frameworks / Libraries</h3>
-    <ul>
-      <li>Bootstrap</li>
-      <li>Node.js</li>
-      <li>Express</li>
-      <li>Custom Tkinter</li>
-    </ul>
-
-    <h3>Tools / Platforms</h3>
-    <ul>
-      <li>Git & GitHub</li>
-      <li>VS Code</li>
-      <li>Unity</li>
-      <li>Netlify</li>
-    </ul>
-
-    <h3>Databases</h3>
-    <ul>
-      <li>MySQL</li>
-      <li>MongoDB</li>
-    </ul>
-
-    <!-- Certificates -->
-    <div class="cert-container">
-
-      <div class="cert-card">
-        <h3>Web Development Certificate</h3>
-        <a href="certificate1.png" target="_blank">View Certificate</a>
-      </div>
-
-      <div class="cert-card">
-        <h3>Python Certificate</h3>
-        <a href="my-certificate2.png" target="_blank">View Certificate</a>
-      </div>
-
+        <label><input type="checkbox" id="uppercase" checked> Uppercase</label>
+        <label><input type="checkbox" id="lowercase" checked> Lowercase</label>
+        <label><input type="checkbox" id="numbers" checked> Numbers</label>
+        <label><input type="checkbox" id="symbols"> Symbols</label>
     </div>
-  </section>
 
-  <!-- Web Apps -->
-  <section>
-    <div class="breadcrumbs">Home / Web Apps</div>
-    <h2>Web Apps</h2>
+    <br>
 
-    <div class="project-card">
-      <h3>Password Generator</h3>
-      <p>A simple web app I built.</p>
-      <a href="passwordgen1/index.html" class="btn">View App</a>
-      <p>language translator</p>
-      <a href="https://r252035m-a11y.github.io/language-translator/" class="btn">View App</a>
-    </div>
-  </section>
-
-  <!-- Contact -->
-  <section>
-    <div class="breadcrumbs">Home / Contact</div>
-    <h2>Contact Me</h2>
-
-    <p>Email: 
-      <a href="mailto:hluposhalom@gmail.com" class="contact-link">
-        hluposhalom@gmail.com
-      </a>
-    </p>
-
-    <p>
-      <a href="https://github.com/r252035m-a11y" class="btn">GitHub</a>
-      <a href="https://www.linkedin.com/in/shalom-hlupo-954aa43b4" class="btn">LinkedIn</a>
-    </p>
-
-    <!-- Contact Form -->
-    <form class="contact-form">
-      <input type="text" placeholder="Your Name" required>
-      <input type="email" placeholder="Your Email" required>
-      <textarea placeholder="Your Message" required></textarea>
-      <button type="submit" class="btn">Send Message</button>
-    </form>
-
-  </section>
-
-  <footer>
-    © 2026 Shalom Hlupo
-  </footer>
-
+    <!-- Buttons -->
+    <button onclick="generatePassword()">Generate Password</button>
+    <button onclick="copyPassword()">Copy Password</button>
 </div>
 
+<!-- Heart rain container (hearts will float over entire page) -->
+<div class="heart-rain"></div>
+
+<!-- Link JS -->
+<script src="script.js"></script>
 </body>
 </html>

@@ -1,0 +1,57 @@
+/* Body and container */
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: pink;
+    text-align: center;
+    overflow-x: hidden; /* prevents scroll from hearts */
+}
+
+.container {
+    background: rgb(207, 11, 178);
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+/* Input fields */
+input[type="text"], input[type="number"] {
+    padding: 10px;
+    margin: 10px;
+    width: 200px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+/* Buttons */
+button {
+    padding: 10px 15px;
+    margin: 5px;
+    border: none;
+    background-color: purple;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: darkviolet;
+}
+
+/* Heart rain animation */
+.heart {
+    position: fixed;
+    top: -10px;
+    font-size: 20px;
+    animation: rain 5s linear infinite;
+    pointer-events: none; /* hearts don’t block clicks */
+}
+
+@keyframes rain {
+    0% { transform: translateY(-10px); opacity: 1; }
+    100% { transform: translateY(100vh); opacity: 0; }
+}
